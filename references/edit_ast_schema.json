@@ -1,0 +1,59 @@
+{
+  "$schema": "edit_ast_schema v2",
+  "video": {
+    "duration_s": 0,
+    "fps": 24,
+    "aspect": "9:16",
+    "resolution": "720x1280"
+  },
+  "shots": [
+    {
+      "shot_id": "SHOT_01",
+      "time_range": "00:00-00:03",
+      "duration_s": 3,
+      "visual": "",
+      "camera": "",
+      "motion_graphics": "",
+      "audio": "",
+      "text_overlay": "",
+      "prompt": {
+        "t2v": "",
+        "i2v": "",
+        "flf2v_first_frame": "",
+        "flf2v_last_frame": ""
+      }
+    }
+  ],
+  "style_dna": {
+    "palette": [],
+    "pacing_cpm": 0,
+    "bpm": 0,
+    "beat_grid": [],
+    "typography": {},
+    "easing_family": ""
+  },
+  "beat_sync": {
+    "sync_error_frames": {
+      "median": 0,
+      "p95": 0,
+      "max": 0
+    },
+    "off_beat_cuts": []
+  },
+  "hook": {
+    "archetype": "",
+    "hook_formula": "",
+    "retention_3s_pct": 0
+  },
+  "authenticity": {
+    "is_ai_generated": false,
+    "confidence": 0,
+    "likely_models": []
+  },
+  "variants": [
+    {
+      "axis": "hook|host|product|language|broll|music",
+      "changes": {}
+    }
+  ]
+}
